@@ -1,0 +1,16 @@
+zigzag-conversion/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── pom.xml
+├── .github/
+│   └── workflows/
+│       └── maven.yml
+├── src/
+│   └── main/
+│       └── java/
+│           └── ZigzagConversion.java
+└── src/
+    └── test/
+        └── java/
+            └── ZigzagConversionTest.java
